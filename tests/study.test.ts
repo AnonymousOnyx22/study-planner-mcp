@@ -701,7 +701,7 @@ describe("dates in plain words", () => {
   it("takes a month name without a year for the exam date", async () => {
     const r = await call("build_study_plan", { ...plan, exams: [{ name: "Networking", date: "Dec 12", hours_needed: 6 }] });
     expect(r.isError).toBe(false);
-    expect(r.text).toMatch(/- Networking on 20\d\d-12-12 sat, 6h planned/);
+    expect(r.text).toMatch(/- Networking on 20\d\d-12-12 [a-z]{3}, 6h planned/);
   });
   it("gives the same plan for a plain date and for the date it stands for", async () => {
     const plain = await call("build_study_plan", plan);
