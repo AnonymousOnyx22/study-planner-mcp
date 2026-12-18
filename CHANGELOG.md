@@ -1,6 +1,8 @@
 # Changelog
 
-## Unreleased
+## 0.1.10
+
+- Update dependencies, including the MCP SDK (1.32.3), TypeScript 7.1 and Vitest 5.1.
 
 - `what_to_study_today` now also returns structured data with an output schema. The sessions for the day, the reviews due, the reviews to catch up, the next reviews and the next exam are plain fields. The text answer is the same as before.
 
